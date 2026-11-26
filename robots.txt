@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aaramwalarajkot.github.io/AARAM-WALA-RAJKOT/sitemap.xml
